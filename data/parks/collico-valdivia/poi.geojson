@@ -1,0 +1,410 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "plano_predio_con_rutas",
+        "name": "Plano predio con rutas",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20292634,
+          -39.81884042999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "se_aletica_de_prohibiciones_port_n_abajo",
+        "name": "Señaletica de prohibiciones (portón abajo)",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2026535368116,
+          -39.81892494845651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "se_aletica_de_prohibiciones_port_n_arriba",
+        "name": "Señaletica de prohibiciones (portón arriba)",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20237173053897,
+          -39.81740211279033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "se_aletica_de_flora_y_fauna",
+        "name": "Señaletica de flora y fauna",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20237173053897,
+          -39.81740211279033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "se_aletica_de_flora_y_fauna",
+        "name": "Señaletica de flora y fauna",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20292106796767,
+          -39.8188683975644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "estacionamiento",
+        "name": "Estacionamiento",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20305913253745,
+          -39.81822630709368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "estacionamiento",
+        "name": "Estacionamiento",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20314953208545,
+          -39.81856714175577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cascada",
+        "name": "Cascada",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.17801560856863,
+          -39.82088964983136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "puente",
+        "name": "Puente",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19405667,
+          -39.82292697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_collico_2_mirador_del_puma",
+        "name": "Cruce Collico 2-mirador del puma",
+        "style": "punto-mirador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18249506002735,
+          -39.82839089851224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_sendero_vietnam",
+        "name": "Cruce Sendero Vietnam",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20343967744822,
+          -39.81892132890545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "mirador_kunstmann_collico",
+        "name": "Mirador Kunstmann Collico",
+        "style": "punto-mirador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19961209610807,
+          -39.82342317057427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "collico_2_mirador_kunstmann_collico",
+        "name": "Collico 2-Mirador Kunstmann Collico",
+        "style": "punto-mirador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19655910941893,
+          -39.82013051477733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_el_muro_budicali",
+        "name": "Cruce El Muro-Budicali",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18845921049089,
+          -39.81768983158469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "collico_2_budicali",
+        "name": "Collico 2-Budicali",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18298655472846,
+          -39.82674250760321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "fin_muro_dinosaurio",
+        "name": "Fin Muro (Dinosaurio)",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18476004,
+          -39.81789647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "collico_2_el_muro",
+        "name": "Collico 2-El Muro",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19775000000001,
+          -39.81855555555561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_el_muro_los_helechos",
+        "name": "Cruce El Muro-Los Helechos",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18987869999998,
+          -39.81852941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_el_muro_collico_1",
+        "name": "Cruce El Muro-Collico 1",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1845610864595,
+          -39.81678407747417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "flecha_hacia_abajo",
+        "name": "Flecha hacia abajo",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19064826,
+          -39.82304165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "se_aletica_con_flecha_continuaci_n_sendero_los_helechos",
+        "name": "Señaletica con flecha continuación sendero Los Helechos",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19030307999996,
+          -39.82292196000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "collico_2_suaveton_cortito",
+        "name": "Collico 2-Suaveton Cortito",
+        "style": "punto-infra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19833093760752,
+          -39.81834377648141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_collico_2_collico_1",
+        "name": "Cruce Collico 2-Collico 1",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.14624785606705,
+          -39.82978203734896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_collico_2_los_helechos",
+        "name": "Cruce Collico 2-Los Helechos",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18976383544444,
+          -39.82350317204001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_collico_2_sanguijuela_der_collico_1_izq",
+        "name": "Cruce Collico 2-Sanguijuela (der)-Collico 1 (izq)",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.16701129310648,
+          -39.83067805762347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_sanguijuela_collico_1",
+        "name": "Cruce sanguijuela-Collico 1",
+        "style": "punto-cruce"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.15655881889634,
+          -39.83196356197311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "poi_id": "cruce_mirador_del_puma_sanguijuela_2",
+        "name": "Cruce Mirador del puma-Sanguijuela 2",
+        "style": "punto-mirador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.15721943653193,
+          -39.83727070745913
+        ]
+      }
+    }
+  ]
+}

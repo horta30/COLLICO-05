@@ -1,0 +1,564 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "parking_01",
+        "zone_type": "parking",
+        "name": "Estacionamiento (KMZ)",
+        "radius_m": 40,
+        "source": "kmz_point_centroid",
+        "source_points": [
+          "Estacionamiento (2 puntos)"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20310433231145,
+          -39.81839672442473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "access_totem_01",
+        "zone_type": "access_totem",
+        "name": "Portón abajo / Señalética prohibiciones (KMZ)",
+        "radius_m": 25,
+        "source": "kmz_point",
+        "source_point_name": "Señaletica de prohibiciones (portón abajo)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2026535368116,
+          -39.81892494845651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "gravel_road_01",
+        "zone_type": "gravel_road",
+        "name": "Portón arriba (KMZ)",
+        "radius_m": 30,
+        "source": "kmz_point",
+        "source_point_name": "Señaletica de prohibiciones (portón arriba)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20237173053897,
+          -39.81740211279033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "gravel_road_02",
+        "zone_type": "gravel_road",
+        "name": "Cruce Sendero Vietnam (KMZ)",
+        "radius_m": 25,
+        "source": "kmz_point",
+        "source_point_name": "Cruce Sendero Vietnam",
+        "notes": "Usado como punto de referencia cercano al acceso; renombrable si corresponde a cruce interno."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20343967744822,
+          -39.81892132890545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_cascada",
+        "zone_type": "trailhead",
+        "trail_name": "Cascada",
+        "trail_id": "cascada",
+        "trail_color": "rojo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_cascada",
+        "zone_type": "trailend",
+        "trail_name": "Cascada",
+        "trail_id": "cascada",
+        "trail_color": "rojo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.17801607387642,
+          -39.82088784611421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_mirador_del_puma",
+        "zone_type": "trailhead",
+        "trail_name": "Mirador del Puma",
+        "trail_id": "mirador_del_puma",
+        "trail_color": "verde",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_mirador_del_puma",
+        "zone_type": "trailend",
+        "trail_name": "Mirador del Puma",
+        "trail_id": "mirador_del_puma",
+        "trail_color": "verde",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.15504842358222,
+          -39.83537812369008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_vietnam",
+        "zone_type": "trailhead",
+        "trail_name": "Vietnam",
+        "trail_id": "vietnam",
+        "trail_color": "naranja",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20262979181786,
+          -39.81894162365726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_vietnam",
+        "zone_type": "trailend",
+        "trail_name": "Vietnam",
+        "trail_id": "vietnam",
+        "trail_color": "naranja",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19962589619124,
+          -39.8234215722286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_mirador_kunstmann_collico",
+        "zone_type": "trailhead",
+        "trail_name": "Mirador Kunstmann Collico",
+        "trail_id": "mirador_kunstmann_collico",
+        "trail_color": "cyan",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_mirador_kunstmann_collico",
+        "zone_type": "trailend",
+        "trail_name": "Mirador Kunstmann Collico",
+        "trail_id": "mirador_kunstmann_collico",
+        "trail_color": "cyan",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19962398099725,
+          -39.8234212984481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_bulicali",
+        "zone_type": "trailhead",
+        "trail_name": "Bulicali",
+        "trail_id": "bulicali",
+        "trail_color": "magenta",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_bulicali",
+        "zone_type": "trailend",
+        "trail_name": "Bulicali",
+        "trail_id": "bulicali",
+        "trail_color": "magenta",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19788036442694,
+          -39.81852561190498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_el_muro",
+        "zone_type": "trailhead",
+        "trail_name": "El muro",
+        "trail_id": "el_muro",
+        "trail_color": "amarillo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_el_muro",
+        "zone_type": "trailend",
+        "trail_name": "El muro",
+        "trail_id": "el_muro",
+        "trail_color": "amarillo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18477326730876,
+          -39.81792831732707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_los_helechos",
+        "zone_type": "trailhead",
+        "trail_name": "Los Helechos",
+        "trail_id": "los_helechos",
+        "trail_color": "rojo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_los_helechos",
+        "zone_type": "trailend",
+        "trail_name": "Los Helechos",
+        "trail_id": "los_helechos",
+        "trail_color": "rojo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19788312375775,
+          -39.818527412501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_suaventon_cortito",
+        "zone_type": "trailhead",
+        "trail_name": "Suaventon cortito",
+        "trail_id": "suaventon_cortito",
+        "trail_color": "verde",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2026287289767,
+          -39.81894100865856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_suaventon_cortito",
+        "zone_type": "trailend",
+        "trail_name": "Suaventon cortito",
+        "trail_id": "suaventon_cortito",
+        "trail_color": "verde",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20264323898782,
+          -39.81893428571387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_collico_2",
+        "zone_type": "trailhead",
+        "trail_name": "Collico 2",
+        "trail_id": "collico_2",
+        "trail_color": "naranja",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_collico_2",
+        "zone_type": "trailend",
+        "trail_name": "Collico 2",
+        "trail_id": "collico_2",
+        "trail_color": "naranja",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.14598836983643,
+          -39.82910665147291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_collico_1",
+        "zone_type": "trailhead",
+        "trail_name": "Collico 1",
+        "trail_id": "collico_1",
+        "trail_color": "cyan",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_collico_1",
+        "zone_type": "trailend",
+        "trail_name": "Collico 1",
+        "trail_id": "collico_1",
+        "trail_color": "cyan",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1459849879806,
+          -39.82910913778545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_sanguijuela",
+        "zone_type": "trailhead",
+        "trail_name": "Sanguijuela",
+        "trail_id": "sanguijuela",
+        "trail_color": "magenta",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_sanguijuela",
+        "zone_type": "trailend",
+        "trail_name": "Sanguijuela",
+        "trail_id": "sanguijuela",
+        "trail_color": "magenta",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1670024329644,
+          -39.83067662580925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailhead_sanguijuela_2",
+        "zone_type": "trailhead",
+        "trail_name": "Sanguijuela 2",
+        "trail_id": "sanguijuela_2",
+        "trail_color": "amarillo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ start coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20263139853031,
+          -39.81894165427713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "park_id": "collico-valdivia",
+        "zone_id": "trailend_sanguijuela_2",
+        "zone_type": "trailend",
+        "trail_name": "Sanguijuela 2",
+        "trail_id": "sanguijuela_2",
+        "trail_color": "amarillo",
+        "radius_m": 20,
+        "notes": "Auto-generated from KMZ end coordinate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.15910006740155,
+          -39.83218264307548
+        ]
+      }
+    }
+  ]
+}

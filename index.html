@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COLLICO 05 — Parque Collico (Valdivia)</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <style>
+    html, body { height: 100%; margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; }
+    #app { height: 100%; display: grid; grid-template-rows: auto 1fr; }
+    header { padding: 10px 14px; border-bottom: 1px solid #e5e7eb; display:flex; gap:12px; align-items:center; }
+    header h1 { font-size: 14px; margin: 0; letter-spacing: .2px; }
+    .pill { font-size: 12px; padding: 4px 8px; border: 1px solid #e5e7eb; border-radius: 999px; background:#fafafa; }
+    #map { width: 100%; height: 100%; }
+    .controls { display:flex; gap:8px; flex-wrap:wrap; }
+    button { font-size:12px; padding:6px 10px; border:1px solid #d1d5db; border-radius:10px; background:white; cursor:pointer; }
+    button.active { border-color:#111827; }
+    .legend { margin-left:auto; display:flex; gap:8px; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>COLLICO 05</h1>
+      <span class="pill">Parque Collico — Valdivia</span>
+      <div class="controls">
+        <button id="btnZones" class="active">Zonas (geofences)</button>
+        <button id="btnTrails" class="active">Senderos</button>
+        <button id="btnPoi" class="active">POIs</button>
+      </div>
+      <div class="legend">
+        <span class="pill">QR único + zonas por GPS</span>
+      </div>
+    </header>
+    <div id="map"></div>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script>
+    const PARK = "collico-valdivia";
+    const DATA_BASE = `./data/parks/${PARK}`;
+
+    const map = new maplibregl.Map({
+      container: "map",
+      style: {
+        version: 8,
+        sources: {
+          osm: {
+            type: "raster",
+            tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
+            tileSize: 256,
+            attribution: "&copy; OpenStreetMap contributors"
+          }
+        },
+        layers: [{ id: "osm", type: "raster", source: "osm" }]
+      },
+      center: [-73.2031, -39.8184],
+      zoom: 13.7
+    });
+
+    map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "top-right");
+
+    async function loadGeoJSON(path) {
+      const res = await fetch(path);
+      if (!res.ok) throw new Error(`No se pudo cargar ${path}`);
+      return await res.json();
+    }
+
+    function fitTo(fc) {
+      const bbox = [Infinity, Infinity, -Infinity, -Infinity];
+      fc.features.forEach(f => {
+        const g = f.geometry;
+        const coords = (g.type === "Point") ? [g.coordinates] :
+                       (g.type === "LineString") ? g.coordinates :
+                       (g.type === "Polygon") ? g.coordinates.flat() : [];
+        coords.forEach(([x,y]) => {
+          bbox[0] = Math.min(bbox[0], x);
+          bbox[1] = Math.min(bbox[1], y);
+          bbox[2] = Math.max(bbox[2], x);
+          bbox[3] = Math.max(bbox[3], y);
+        });
+      });
+      if (isFinite(bbox[0])) map.fitBounds([[bbox[0], bbox[1]],[bbox[2], bbox[3]]], { padding: 40 });
+    }
+
+    map.on("load", async () => {
+      const [zones, trails, poi] = await Promise.all([
+        loadGeoJSON(`${DATA_BASE}/zones.geojson`),
+        loadGeoJSON(`${DATA_BASE}/trails.geojson`),
+        loadGeoJSON(`${DATA_BASE}/poi.geojson`),
+      ]);
+
+      map.addSource("zones", { type: "geojson", data: zones });
+      map.addSource("trails", { type: "geojson", data: trails });
+      map.addSource("poi", { type: "geojson", data: poi });
+
+      // Trails lines
+      map.addLayer({
+        id: "trails-line",
+        type: "line",
+        source: "trails",
+        paint: {
+          "line-width": 3,
+          "line-opacity": 0.9,
+          "line-color": [
+            "match",
+            ["get", "color"],
+            "rojo", "#ef4444",
+            "verde", "#22c55e",
+            "naranja", "#f97316",
+            "cyan", "#06b6d4",
+            "magenta", "#d946ef",
+            "amarillo", "#eab308",
+            "#111827"
+          ]
+        }
+      });
+
+      // Zones circles (geofence points)
+      map.addLayer({
+        id: "zones-circle",
+        type: "circle",
+        source: "zones",
+        paint: {
+          "circle-radius": 6,
+          "circle-stroke-width": 2,
+          "circle-stroke-color": "#111827",
+          "circle-color": [
+            "match",
+            ["get", "zone_type"],
+            "parking", "#0ea5e9",
+            "access_totem", "#111827",
+            "gravel_road", "#94a3b8",
+            "trailhead", "#22c55e",
+            "trailend", "#ef4444",
+            "#a855f7"
+          ],
+          "circle-opacity": 0.95
+        }
+      });
+
+      // POIs
+      map.addLayer({
+        id: "poi-circle",
+        type: "circle",
+        source: "poi",
+        paint: {
+          "circle-radius": 5,
+          "circle-stroke-width": 1.5,
+          "circle-stroke-color": "#111827",
+          "circle-color": [
+            "match",
+            ["get", "style"],
+            "punto-infra", "#f59e0b",
+            "punto-cruce", "#3b82f6",
+            "punto-mirador", "#22c55e",
+            "#64748b"
+          ],
+          "circle-opacity": 0.9
+        }
+      });
+
+      // Popups
+      function popupHTML(props) {
+        const rows = Object.entries(props)
+          .filter(([k,v]) => v !== null && v !== undefined && v !== "")
+          .slice(0, 12)
+          .map(([k,v]) => `<div style="display:flex;gap:8px;"><b style="min-width:110px">${k}</b><span>${String(v)}</span></div>`)
+          .join("");
+        return `<div style="font-size:12px;line-height:1.35">${rows}</div>`;
+      }
+
+      map.on("click", "zones-circle", (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        new maplibregl.Popup({ closeButton: true })
+          .setLngLat(e.lngLat)
+          .setHTML(`<div style="font-weight:700;margin-bottom:6px">Zona</div>${popupHTML(f.properties)}`)
+          .addTo(map);
+      });
+
+      map.on("click", "trails-line", (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        new maplibregl.Popup({ closeButton: true })
+          .setLngLat(e.lngLat)
+          .setHTML(`<div style="font-weight:700;margin-bottom:6px">Sendero</div>${popupHTML(f.properties)}`)
+          .addTo(map);
+      });
+
+      map.on("click", "poi-circle", (e) => {
+        const f = e.features?.[0];
+        if (!f) return;
+        new maplibregl.Popup({ closeButton: true })
+          .setLngLat(e.lngLat)
+          .setHTML(`<div style="font-weight:700;margin-bottom:6px">POI</div>${popupHTML(f.properties)}`)
+          .addTo(map);
+      });
+
+      fitTo(trails);
+    });
+
+    // Layer toggles
+    const btnZones = document.getElementById("btnZones");
+    const btnTrails = document.getElementById("btnTrails");
+    const btnPoi = document.getElementById("btnPoi");
+
+    function toggleLayer(btn, layerId) {
+      const vis = map.getLayoutProperty(layerId, "visibility");
+      const next = (vis === "none") ? "visible" : "none";
+      map.setLayoutProperty(layerId, "visibility", next);
+      btn.classList.toggle("active", next === "visible");
+    }
+
+    btnZones.onclick = () => toggleLayer(btnZones, "zones-circle");
+    btnTrails.onclick = () => toggleLayer(btnTrails, "trails-line");
+    btnPoi.onclick = () => toggleLayer(btnPoi, "poi-circle");
+  </script>
+</body>
+</html>
